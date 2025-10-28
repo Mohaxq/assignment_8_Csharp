@@ -1,0 +1,14 @@
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.AssemblyInfoInputs.cache
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.AssemblyInfo.cs
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.csproj.CoreCompileInputs.cache
+C:\Users\ACER\source\repos\assign8\assign8\bin\Debug\net8.0\assign8.exe
+C:\Users\ACER\source\repos\assign8\assign8\bin\Debug\net8.0\assign8.deps.json
+C:\Users\ACER\source\repos\assign8\assign8\bin\Debug\net8.0\assign8.runtimeconfig.json
+C:\Users\ACER\source\repos\assign8\assign8\bin\Debug\net8.0\assign8.dll
+C:\Users\ACER\source\repos\assign8\assign8\bin\Debug\net8.0\assign8.pdb
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.dll
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\refint\assign8.dll
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.pdb
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\assign8.genruntimeconfig.cache
+C:\Users\ACER\source\repos\assign8\assign8\obj\Debug\net8.0\ref\assign8.dll
